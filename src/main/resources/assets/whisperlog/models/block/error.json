@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "whisperlog:block/minecraft-error-texture",
+    "up": "whisperlog:block/minecraft-error-texture",
+    "north": "whisperlog:block/minecraft-error-texture",
+    "east": "whisperlog:block/minecraft-error-texture",
+    "south": "whisperlog:block/minecraft-error-texture",
+    "west": "whisperlog:block/minecraft-error-texture",
+    "particle": "whisperlog:block/minecraft-error-texture"
+  },
+  "render_type": "solid"
+}

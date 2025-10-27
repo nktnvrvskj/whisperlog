@@ -1,0 +1,167 @@
+{
+  "mod_elements": [
+    {
+      "name": "Null0",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "null_0",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/entity/Null0Entity.java",
+          "src/main/java/net/data/whisperlog/client/renderer/Null0Renderer.java"
+        ]
+      }
+    },
+    {
+      "name": "SteamSignsMod",
+      "type": "code",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "steam_signs_mod",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/SteamSignsMod.java"
+        ]
+      }
+    },
+    {
+      "name": "SignSpawner",
+      "type": "code",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "sign_spawner",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/SignSpawner.java"
+        ]
+      }
+    },
+    {
+      "name": "GuiMenu",
+      "type": "code",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gui_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/GuiMenu.java"
+        ]
+      }
+    },
+    {
+      "name": "Null0eye",
+      "type": "code",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "null_0eye",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/Null0eye.java"
+        ]
+      }
+    },
+    {
+      "name": "Error",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "error",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/block/ErrorBlock.java",
+          "src/main/resources/assets/whisperlog/blockstates/error.json",
+          "src/main/resources/assets/whisperlog/models/block/error.json",
+          "src/main/resources/assets/whisperlog/models/item/error.json"
+        ]
+      }
+    },
+    {
+      "name": "ErrorBlockMod",
+      "type": "code",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "error_block_mod",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/ErrorBlockMod.java"
+        ]
+      }
+    },
+    {
+      "name": "FileInstaller",
+      "type": "code",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "file_installer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/FileInstaller.java"
+        ]
+      }
+    },
+    {
+      "name": "PythonExecutor",
+      "type": "code",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "python_executor",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/PythonExecutor.java"
+        ]
+      }
+    },
+    {
+      "name": "MyCommands",
+      "type": "code",
+      "sortid": 9,
+      "compiles": false,
+      "locked_code": true,
+      "registry_name": "my_commands",
+      "metadata": {
+        "files": [
+          "src/main/java/net/data/whisperlog/MyCommands.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "language_map": {
+    "en_us": {
+      "block.whisperlog.error": "Error",
+      "entity.whisperlog.null_0": "Null 0"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "whisperlog",
+    "modName": "§c§kYour logs whisper",
+    "version": "1.0.0",
+    "author": "SystemX",
+    "websiteURL": "https://mcreator.net",
+    "license": "Academic Free License v3.0",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.data.whisperlog",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202300452316
+}
